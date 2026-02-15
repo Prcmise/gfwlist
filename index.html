@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Waste</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="container masthead__inner">
+        <p class="eyebrow">Independent Journal Platform</p>
+        <h1>Academic Waste</h1>
+        <p class="tagline">A Platform for Structurally Failure and Unnecessary Thought.</p>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="主导航">
+      <div class="container tabs__inner">
+        <button class="tab is-active" data-target="articles">浏览文章</button>
+        <button class="tab" data-target="about">关于期刊</button>
+        <button class="tab" data-target="submit">投稿</button>
+      </div>
+    </nav>
+
+    <main class="container main-content">
+      <section id="articles" class="panel is-active" aria-labelledby="browse-articles">
+        <div class="panel-grid">
+          <div>
+            <h2 id="browse-articles">Articles</h2>
+            <p class="lead">
+              Academic Waste is now launched and open for submission. Articles are published continuously and later assembled into issues.
+            </p>
+            <div id="article-list" class="article-list"></div>
+          </div>
+
+          <aside class="publish-box">
+            <h3>Submit a New Article</h3>
+            <p>Submit your work and archive what the present is not ready to value.</p>
+            <form id="publish-form" class="publish-form">
+              <label>
+                Title
+                <input type="text" name="title" required />
+              </label>
+              <label>
+                Author(s)
+                <input type="text" name="author" required />
+              </label>
+              <label>
+                Abstract
+                <textarea name="abstract" rows="4" required></textarea>
+              </label>
+              <button type="submit">Publish</button>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="panel" aria-labelledby="about-journal">
+        <h2 id="about-journal">About Academic Waste</h2>
+        <article class="copy-block">
+          <h3>Mission</h3>
+          <p>
+            Academic Waste is a structurally formal, independently operated publication platform designed to archive what currently appears unnecessary in academic production.
+          </p>
+          <p>
+            We publish research fragments, aesthetically pleasing but epistemically empty data, unfinished hypotheses, and opinions that nobody cares about. Some submissions may lack rigor. Some may lack relevance. A few may lack both.
+          </p>
+          <p>Are they truly useless? Or simply waiting for a different intellectual climate?</p>
+          <p>Academic Waste does not decide. It archives.</p>
+
+          <h3>Scope of Publication</h3>
+          <ul>
+            <li><strong>Original Research</strong>: Sudden, loosely reasoned, and wildly speculative research that somehow almost sounds convincing — provided that all data are real.</li>
+            <li><strong>Nonsense Data</strong>: Results without academic significance but potentially worth sharing.</li>
+            <li><strong>Perspective</strong>: Commentary on academic culture, publishing, metrics, institutional behavior, or intellectual trends.</li>
+            <li><strong>Review</strong>: Sharp, possibly irreverent overviews of research fields or methodological systems.</li>
+          </ul>
+
+          <h3>Journal Metrics</h3>
+          <ul>
+            <li>Annual publication volume: Undetermined.</li>
+            <li>Acceptance rate: Potentially high.</li>
+            <li>Citation count: Likely low.</li>
+            <li>Expected Impact Factor: IF → 0⁺.</li>
+            <li>Average processing time: Variable, depending on the editor-in-chief's mood, energy level, and general existential condition.</li>
+          </ul>
+
+          <h3>Formal Structure</h3>
+          <p>All submissions should include:</p>
+          <ul>
+            <li>Title</li>
+            <li>Author(s) (anonymous, pseudonymous, or real names)</li>
+            <li>Abstract</li>
+            <li>Main Text</li>
+            <li>Figures/Tables (if applicable)</li>
+            <li>References (optional)</li>
+            <li>Author Contribution (if ≥2 authors)</li>
+            <li>AI Assistance Disclosure</li>
+            <li>Ethics, Data &amp; Conflict Statement</li>
+          </ul>
+          <p>Academic Waste imitates the structure of a journal. It does not claim institutional authority.</p>
+
+          <h3>Ethics &amp; Responsibility</h3>
+          <ul>
+            <li>No plagiarism</li>
+            <li>No fabrication or falsification</li>
+            <li>All data must be real</li>
+            <li>No copyright violation</li>
+            <li>No illegal acquisition of materials</li>
+            <li>No discriminatory or hateful content</li>
+          </ul>
+          <p>Authors bear full responsibility for their submissions.</p>
+          <p>
+            Academic Waste is not indexed in academic databases and should not be considered a formal academic credential.
+          </p>
+
+          <h3>AI Policy</h3>
+          <p>
+            AI tools may be used for language refinement, idea discussion, or illustration drafting. AI systems cannot be listed as authors. Core intellectual responsibility and experimental work must originate from real individuals.
+          </p>
+        </article>
+      </section>
+
+      <section id="submit" class="panel" aria-labelledby="submission">
+        <h2 id="submission">Submission</h2>
+        <article class="copy-block">
+          <p>Submissions are now open.</p>
+          <p>Submissions are accepted through:</p>
+          <ul>
+            <li>Web submission form</li>
+            <li>Official email</li>
+            <li>Direct message channels (as announced)</li>
+          </ul>
+          <p>All accepted articles will be manually archived and assigned an ID.</p>
+          <p>
+            Academic Waste is an archive of redundancy, latency, and premature dismissal. If something seems unnecessary today, that is sufficient reason to record it.
+          </p>
+          <p>We publish what the present is not ready to value.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Academic Waste</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
